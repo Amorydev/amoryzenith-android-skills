@@ -1,5 +1,5 @@
 {
-  "name": "@amorydev/android-agent-kit",
+  "name": "android-agent-kit",
   "version": "1.0.0",
   "description": "AI Agent system for Android development — Kotlin + Jetpack Compose (Gemini / AI coding assistants)",
   "main": "index.js",
