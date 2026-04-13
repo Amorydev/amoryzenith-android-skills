@@ -13,9 +13,10 @@ desktop.ini
 *.swp
 *.swo
 
-# Node (in case of any tooling)
+# Node
 node_modules/
 package-lock.json
+.npmrc
 
 # Temp files
 *.tmp

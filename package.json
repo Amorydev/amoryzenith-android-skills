@@ -1,0 +1,42 @@
+{
+  "name": "@amorydev/android-agent-kit",
+  "version": "1.0.0",
+  "description": "AI Agent system for Android development — Kotlin + Jetpack Compose (Gemini / AI coding assistants)",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "ARCHITECTURE.md",
+    "README.md",
+    "agents/",
+    "workflows/",
+    "skills/",
+    "rules/"
+  ],
+  "keywords": [
+    "android",
+    "kotlin",
+    "jetpack-compose",
+    "ai-agent",
+    "gemini",
+    "mvvm",
+    "clean-architecture",
+    "hilt",
+    "coroutines",
+    "compose",
+    "mobile",
+    "agent-kit"
+  ],
+  "author": "Amorydev",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Amorydev/amoryzenith-android-skills.git"
+  },
+  "homepage": "https://github.com/Amorydev/amoryzenith-android-skills#readme",
+  "bugs": {
+    "url": "https://github.com/Amorydev/amoryzenith-android-skills/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
